@@ -1,0 +1,5 @@
+pandas
+requests
+openai
+pydantic
+python-dotenv
